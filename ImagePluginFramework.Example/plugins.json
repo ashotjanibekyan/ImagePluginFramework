@@ -1,0 +1,5 @@
+{
+  "Resize": "ImagePluginFramework.Plugins.ResizePlugin",
+  "Blur": "ImagePluginFramework.Plugins.BlurPlugin",
+  "Grayscale": "ImagePluginFramework.Plugins.GrayscalePlugin"
+}

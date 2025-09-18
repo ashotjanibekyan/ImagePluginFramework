@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagePluginFramework", "ImagePluginFramework\ImagePluginFramework.csproj", "{ACF3C08B-4D27-4F75-807E-721C6B633591}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagePluginFramework.Example", "ImagePluginFramework.Example\ImagePluginFramework.Example.csproj", "{B1F63EAD-3077-4831-85BD-B74CC0B62BF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagePluginFramework.MyCustomNonDefaultPlugin", "ImagePluginFramework.MyCustomNonDefaultPlugin\ImagePluginFramework.MyCustomNonDefaultPlugin.csproj", "{922A654C-E61F-4E21-852E-1CF15CAD9EE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagePluginFramework.Core", "ImagePluginFramework.Core\ImagePluginFramework.Core.csproj", "{1FD69EAF-84B3-4E39-9228-F9F48EBB725E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagePluginFramework.Tests", "ImagePluginFramework.Tests\ImagePluginFramework.Tests.csproj", "{D769E23E-0F5D-4996-BDB5-0314C1BF352D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACF3C08B-4D27-4F75-807E-721C6B633591}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACF3C08B-4D27-4F75-807E-721C6B633591}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACF3C08B-4D27-4F75-807E-721C6B633591}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACF3C08B-4D27-4F75-807E-721C6B633591}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1F63EAD-3077-4831-85BD-B74CC0B62BF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1F63EAD-3077-4831-85BD-B74CC0B62BF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1F63EAD-3077-4831-85BD-B74CC0B62BF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1F63EAD-3077-4831-85BD-B74CC0B62BF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{922A654C-E61F-4E21-852E-1CF15CAD9EE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{922A654C-E61F-4E21-852E-1CF15CAD9EE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{922A654C-E61F-4E21-852E-1CF15CAD9EE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{922A654C-E61F-4E21-852E-1CF15CAD9EE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FD69EAF-84B3-4E39-9228-F9F48EBB725E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FD69EAF-84B3-4E39-9228-F9F48EBB725E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FD69EAF-84B3-4E39-9228-F9F48EBB725E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FD69EAF-84B3-4E39-9228-F9F48EBB725E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D769E23E-0F5D-4996-BDB5-0314C1BF352D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D769E23E-0F5D-4996-BDB5-0314C1BF352D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D769E23E-0F5D-4996-BDB5-0314C1BF352D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D769E23E-0F5D-4996-BDB5-0314C1BF352D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
